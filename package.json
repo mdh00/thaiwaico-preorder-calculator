@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "minimatch": "^11.0.28",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
